@@ -1,0 +1,5 @@
+tkcalendar
+pandas
+matplotlib
+yfinance
+mplfinance
